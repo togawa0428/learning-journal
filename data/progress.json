@@ -1,11 +1,11 @@
 {
-  "completed": 57,
+  "completed": 80,
   "total": 246,
-  "percent": 23.2,
+  "percent": 32.5,
   "courses": {
     "DX": {
       "label": "DX推進講座",
-      "completed": 57,
+      "completed": 80,
       "total": 131
     },
     "PMBOK": {
@@ -42,6 +42,10 @@
     {
       "date": "2026-12-04",
       "completed": 4
+    },
+    {
+      "date": "2026-12-19",
+      "completed": 23
     }
   ],
   "undatedCompleted": 0
